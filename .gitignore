@@ -1,0 +1,28 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Databases & Heavy Raw Data
+*.db
+*.sqlite
+*.sqlite3
+data/*.csv
+!data/ai_classified_reviews.csv
+
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter & Scratch Files
+.ipynb_checkpoints/
+*_probe.py
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
